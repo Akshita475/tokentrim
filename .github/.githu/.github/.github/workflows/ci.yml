@@ -15,5 +15,6 @@ jobs:
           node-version: 22
       - run: npm install --legacy-peer-deps
       - run: npm run lint
+      - run: npx next typegen
       - run: npx tsc --noEmit
       - run: npx vitest run
