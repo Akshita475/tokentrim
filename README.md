@@ -1,55 +1,30 @@
 # TokenTrim
 
-Stop overpaying for LLM tokens. TokenTrim is a Next.js and TypeScript web app that estimates and compares monthly and annual LLM inference spend across OpenAI, Anthropic, and Google models from a sample prompt and monthly traffic volume.
+TokenTrim is an LLM cost optimizer web app built for founders, engineers, and product teams who pay for LLM APIs and want to cut monthly token spend without sacrificing output quality. It lets users inspect their workload costs, compare cheaper model tiers and pricing levers, and immediately see realistic monthly and annual savings before committing to any change. Built for the Meterline Round 1 assignment.
 
-**Live Demo:** https://tokentrim-lime.vercel.app  
-**Repository:** https://github.com/Akshita475/tokentrim
+- **Live Demo:** https://tokentrim-lime.vercel.app
+- **GitHub Repository:** https://github.com/Akshita475/tokentrim
+- **Demo Video:** [Watch Demo Video](https://drive.google.com/file/d/1fqh_N3DArpot--u2lkpgvRrClk45Brnt/view?usp=drivesdk)
 
-## Features
+---
 
-- **Quick Demo Presets:** Switch between *Support Ticket Triage*, *PR Code Review*, and *Doc Summarizer* with a live input token estimate.
-- **Cost Analysis API (`/api/analyze`):** Calculates current spend, lowest-cost alternative savings, and annual projection from prompt tokens, expected output tokens, and monthly requests.
-- **Model Comparison:** Compares GPT-4o, GPT-4o mini, Claude 3.5 Sonnet, Claude 3.5 Haiku, Gemini 2.5 Pro, and Gemini 2.5 Flash.
-- **Visual Breakdown & Controls:** Monthly Cost Breakdown bars with **Copy Report**, plus Provider, Tier, and Sort filters on the comparison table.
-- **Unit Tests:** Vitest unit tests covering the token estimator logic.
+## Screenshots
 
-## Tech Stack
+### 1. TokenTrim View 1
+![TokenTrim Screenshot 1](./Screenshot%202026-12-21%20133743.png)
 
-- Next.js (`16.5.1`)
-- TypeScript
-- CSS
-- Vitest
+### 2. TokenTrim View 2
+![TokenTrim Screenshot 2](./Screenshot%202026-12-21%20134316.png)
 
-## Local Development
+### 3. TokenTrim View 3
+![TokenTrim Screenshot 3](./Screenshot%202026-12-21%20134626.png)
 
+---
+
+## Quick Start
+
+### 1. Install dependencies
 ```bash
 git clone [https://github.com/Akshita475/tokentrim.git](https://github.com/Akshita475/tokentrim.git)
 cd tokentrim
 npm install --legacy-peer-deps
-npm run dev
-```
-
-Open `http://localhost:3000` in your browser.
-
-> **Note:** `--legacy-peer-deps` is required due to a peer dependency conflict between `vitest` and `@types/node`. The same install command is configured on Vercel.
-
-## Scripts
-
-- `npm run dev` — Start the development server
-- `npm run build` — Build for production
-- `npm run start` — Run the production build locally
-
-## Project Documentation
-
-- `ARCHITECTURE.md` — Application architecture
-- `BUILD_LOG.md` — Build log and iteration notes
-- `CUSTOMER_CONVERSATIONS.md` — Customer discovery notes
-- `GTM.md` — Go-to-market plan
-- `LANDING_COPY.md` — Landing page copy
-- `METRICS.md` — Tracking metrics
-- `MODEL_TIERS.md` — Model tier definitions
-- `PRICING_SOURCES.md` — Pricing sources and references
-- `PROMPTS.md` — Prompt templates
-- `RETRO.md` — Retrospective notes
-- `TESTS.md` — Testing documentation
-- `UNIT_ECONOMICS.md` — Unit economics analysis
